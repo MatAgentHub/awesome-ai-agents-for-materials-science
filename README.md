@@ -48,6 +48,10 @@ AI agents specifically designed for in-silico materials discovery and design.
 
 <!-- Tools that can be useful for developing AI agents for materials research. -->
 
+### Related materials design tools
+
+- [MatterSeek](https://www.yuyaomatterseek.net/) — A general-purpose AI platform for the research, design and development of new materials.
+
 ## 📄 Survery papers
 - [A Survey of AI for Materials Science: Foundation Models, LLM Agents, Datasets, and Tools](https://arxiv.org/abs/2506.20743)
 - [Role of Large Language Models and Retrieval-Augmented Generation for Accelerating Crystalline Material Discovery: A Systematic Review](https://arxiv.org/abs/2508.06691)
