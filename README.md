@@ -21,6 +21,7 @@ AI agents and frameworks that can be applied broadly across materials science do
 | MatAgent | [MatAgent: A human-in-the-loop multi-agent LLM framework for accelerating the material science discovery cycle](https://openreview.net/forum?id=2Nm6Ef4tZD) (2025) | [GitHub](https://github.com/adibgpt/MatAgent) |
 | EI Agente | [El Agente: An autonomous agent for quantum chemistry](https://www.cell.com/matter/fulltext/S2590-2385(25)00306-6) (2025) |  |
 | VASPilot | [VASPilot: MCP-Facilitated Multi-Agent Intelligence for Autonomous VASP Simulations](https://arxiv.org/abs/2508.07035) (2025) | |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - |
 
 
 ## 💡 AI Agents for Materials Discovery
